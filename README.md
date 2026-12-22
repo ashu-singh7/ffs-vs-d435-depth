@@ -5,6 +5,8 @@ Detection and Pose estimation using Fast-foundation stereo against on-board d435
 
 <img width="1193" height="635" alt="image" src="https://github.com/user-attachments/assets/e5c082f3-a786-4227-a15f-eaa44f806e03" />
 
+## Test Result
+<img width="848" height="480" alt="g2_pose" src="https://github.com/user-attachments/assets/467e61f9-e8ea-47c1-ac76-27e29f433f99" />
 
 # RealSense object detection + pose estimation
 
