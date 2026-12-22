@@ -1,0 +1,14 @@
+ultralytics>=8.3
+numpy>=1.24,<2            # open3d / pyrealsense2 here are built for numpy 1.x
+opencv-python>=4.8
+open3d>=0.17
+pyrealsense2>=2.54
+PyYAML>=6.0
+# CUDA build of torch (GPU training, and needed for Fast-FoundationStereo):
+#   pip install torch==2.6.0 torchvision==0.21.0 --index-url https://download.pytorch.org/whl/cu124
+# Fast-FoundationStereo (research use only; checkout kept outside the project):
+timm
+einops
+omegaconf
+imageio
+# Labelling uses VisioFirm, installed in its own venv (see 01_labelling/label.py).

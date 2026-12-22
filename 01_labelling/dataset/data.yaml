@@ -1,0 +1,7 @@
+path: D:/VS/P1_FFS/01_labelling/dataset
+train: images/train
+val: images/val
+names:
+  0: Clip
+  1: Toy Car
+  2: USB

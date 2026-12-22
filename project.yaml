@@ -1,0 +1,31 @@
+# Shared settings for all three stages (labelling -> training -> inference).
+# Relative paths resolve against this file's folder.
+
+# Order defines the YOLO class ids. Never reorder after training a model;
+# only append new classes at the end. Use exactly these names as the class
+# list of the VisioFirm project, so auto-labelling with models/best.pt matches.
+classes: [Clip, Toy Car, USB]
+
+# Other spellings found in label files -> canonical class name (case-insensitive).
+label_aliases:
+  clip: Clip
+  toy car: Toy Car
+  usb: USB
+
+# Fraction of NEW images sent to the validation split (existing assignments in
+# split.yaml are never changed).
+val_fraction: 0.2
+
+paths:
+  visiofirm_app: D:/VS/P8_VisioFormAutoLabel/VisioFirm   # VisioFirm checkout (with its .venv)
+  images_dir: 01_labelling/data/images         # captured images waiting to be labelled
+  depth_dir: 01_labelling/data/depth           # aligned depth + intrinsics from capture.py
+  upload_dir: 01_labelling/data/upload         # zips built for uploading into VisioFirm
+  visiofirm_dir: 01_labelling/data/visiofirm   # labels imported from VisioFirm exports
+  labelme_dir: 01_labelling/data/labelme       # earlier labelme-labelled images
+  split_file: 01_labelling/data/split.yaml     # which image goes to train / val
+  dataset_dir: 01_labelling/dataset            # generated YOLO-seg dataset (do not edit)
+  runs_dir: 02_training/runs                   # training outputs
+  pretrained_dir: models/pretrained            # base weights (yolo11n-seg.pt, ...)
+  model: models/best.pt                        # the model detection, pose and auto-label use
+  outputs_dir: 03_inference/outputs            # detection / pose results

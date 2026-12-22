@@ -1,0 +1,102 @@
+{
+  "Description": null,
+  "Background": {
+    "Width": 1920.0,
+    "Height": 1080.0,
+    "Color": "#FFD3D3D3"
+  },
+  "ClassifyClass": null,
+  "Objects": [
+    {
+      "Class": {
+        "$ref": "#A"
+      },
+      "Name": "A20250829.1817",
+      "Fontsize": 20,
+      "IsBase": false,
+      "Layers": [
+        {
+          "DrawMode": 0,
+          "Shape": {
+            "$type": "SolLabelLib.MPolygon, SolLabelLib",
+            "Point0": "320,0",
+            "Points": [
+              "279,0",
+              "279,2",
+              "284,2",
+              "285,3",
+              "294,3",
+              "295,4",
+              "305,4",
+              "306,5",
+              "315,5",
+              "316,6",
+              "320,6",
+              "320,0"
+            ],
+            "Angle": 0.0,
+            "IsInDesignMode": false
+          }
+        }
+      ],
+      "IsVisible": true,
+      "Metadata": [],
+      "PickPoints": [],
+      "Angle": 0.0,
+      "SegFilename": "A20250829.1817"
+    },
+    {
+      "Class": {
+        "$ref": "#C"
+      },
+      "Name": "C20250829.1817",
+      "Fontsize": 20,
+      "IsBase": false,
+      "Layers": [
+        {
+          "DrawMode": 0,
+          "Shape": {
+            "$type": "SolLabelLib.MPolygon, SolLabelLib",
+            "Point0": "304,242",
+            "Points": [
+              "284,242",
+              "283,243",
+              "243,243",
+              "242,244",
+              "202,244",
+              "201,245",
+              "161,245",
+              "160,246",
+              "120,246",
+              "119,247",
+              "79,247",
+              "78,248",
+              "38,248",
+              "37,249",
+              "0,249",
+              "0,320",
+              "320,320",
+              "320,254",
+              "317,251",
+              "316,251",
+              "314,249",
+              "313,249",
+              "310,246",
+              "309,246",
+              "306,243",
+              "305,243",
+              "304,242"
+            ],
+            "Angle": 0.0,
+            "IsInDesignMode": false
+          }
+        }
+      ],
+      "IsVisible": true,
+      "Metadata": [],
+      "PickPoints": [],
+      "Angle": 0.0,
+      "SegFilename": "C20250829.1817"
+    }
+  ]
+}

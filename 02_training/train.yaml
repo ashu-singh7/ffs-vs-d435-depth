@@ -1,0 +1,11 @@
+# Hyper-parameters for train.py. Any ultralytics train argument can be added
+# here (lr0, mosaic, degrees, ...). Command-line flags override these values.
+
+model: yolo11n-seg.pt   # name in models/pretrained/, or a path to a .pt to fine-tune
+epochs: 1000
+patience: 100           # stop early after this many epochs without improvement
+imgsz: 1280
+batch: 4
+workers: 0              # 0 avoids multiprocessing issues on Windows
+device: 0               # GPU index, or "cpu"
+name: seg               # run folder: runs/<name>, runs/<name>2, ...

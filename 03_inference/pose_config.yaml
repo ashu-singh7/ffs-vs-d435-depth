@@ -1,0 +1,49 @@
+# Settings for pose.py (and the stream settings capture.py uses).
+# Any key omitted falls back to the default in rs_yolo_pcd/config.py.
+# Relative paths resolve against this file's folder.
+
+# --- Streams (depth and color must share resolution so masks align 1:1) ---
+width: 848
+height: 480
+fps: 30
+
+# --- Depth sensor manual controls ---
+depth_exposure: 8000.0
+depth_gain: 16.0
+
+# --- Color sensor manual controls ---
+color_exposure: 550.0
+color_gain: 80.0
+
+# --- YOLO segmentation model (MUST be a *-seg model) ---
+model_path: ../models/best.pt
+conf: 0.25
+imgsz: null              # null = the size the model was trained at (1280)
+min_object_points: 50
+
+# --- Plane fitting (RANSAC) ---
+plane_dist_threshold: 0.003  # meters (3 mm: small objects at 20-60 cm; 10 mm let RANSAC tilt freely)
+plane_ransac_n: 3
+plane_iterations: 10000      # more attempts = steadier result on small objects
+support_cut: 0.003           # meters: ignore object points this close to the surface it rests on (0 = off)
+
+# --- Outlier removal ---
+sor_neighbors: 20
+sor_std_ratio: 2.0
+
+# --- Depth used for pose ---
+# realsense = the D435's hardware depth; ffs = Fast-FoundationStereo on the IR pair
+# (research use only - NVIDIA License 3.3; needs a CUDA GPU; ~0.15 s per snapshot).
+depth_source: ffs
+ir_streams: true             # stream the IR pair (needed for ffs; saved by capture.py)
+ffs_repo: D:/VS/P12_FastFoundationStereo
+ffs_checkpoint: D:/VS/P12_FastFoundationStereo/weights/23-36-37/model_best_bp2_serialize.pth
+ffs_valid_iters: 8
+ffs_max_disp: 192
+
+# --- Drawing ---
+axis_length: 0.05            # meters
+
+# --- Per-object .ply export (saved in the RAW camera frame) ---
+save_ply: true
+ply_output_dir: outputs/ply

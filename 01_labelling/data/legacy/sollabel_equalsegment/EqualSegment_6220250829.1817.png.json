@@ -1,0 +1,67 @@
+{
+  "Description": null,
+  "Background": {
+    "Width": 1920.0,
+    "Height": 1080.0,
+    "Color": "#FFD3D3D3"
+  },
+  "ClassifyClass": null,
+  "Objects": [
+    {
+      "Class": {
+        "$ref": "#A"
+      },
+      "Name": "A20250829.1817",
+      "Fontsize": 20,
+      "IsBase": false,
+      "Layers": [
+        {
+          "DrawMode": 0,
+          "Shape": {
+            "$type": "SolLabelLib.MPolygon, SolLabelLib",
+            "Point0": "80,0",
+            "Points": [
+              "0,0",
+              "0,187",
+              "7,187",
+              "8,186",
+              "25,186",
+              "26,185",
+              "43,185",
+              "44,184",
+              "61,184",
+              "62,183",
+              "79,183",
+              "80,182",
+              "88,182",
+              "88,171",
+              "87,170",
+              "87,148",
+              "86,147",
+              "86,125",
+              "85,124",
+              "85,102",
+              "84,101",
+              "84,79",
+              "83,78",
+              "83,56",
+              "82,55",
+              "82,33",
+              "81,32",
+              "81,10",
+              "80,9",
+              "80,0"
+            ],
+            "Angle": 0.0,
+            "IsInDesignMode": false
+          }
+        }
+      ],
+      "IsVisible": true,
+      "Metadata": [],
+      "PickPoints": [],
+      "Angle": 0.0,
+      "SegFilename": "A20250829.1817"
+    }
+  ]
+}
