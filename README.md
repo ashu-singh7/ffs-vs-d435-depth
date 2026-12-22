@@ -1,6 +1,11 @@
 # ffs-vs-d435-depth
 Detection and Pose estimation using Fast-foundation stereo against on-board d435 depth accuracy and performance comparison
 
+<img width="1343" height="716" alt="image" src="https://github.com/user-attachments/assets/58e4e0d3-ef5e-4f41-8b4f-0ac79851c841" />
+
+<img width="1193" height="635" alt="image" src="https://github.com/user-attachments/assets/e5c082f3-a786-4227-a15f-eaa44f806e03" />
+
+
 # RealSense object detection + pose estimation
 
 Label images → train a YOLO11 segmentation model → detect objects and estimate
